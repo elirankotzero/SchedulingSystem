@@ -1,0 +1,12 @@
+.env*
+!.env.example
+target/
+*.class
+*.jar
+.idea/
+*.iml
+*.log
+*.db
+*.pem
+*.key
+.DS_Store
